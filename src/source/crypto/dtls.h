@@ -248,7 +248,7 @@ INT32 dtls_session_sendCallback(PVOID, const unsigned char*, ULONG);
 INT32 dtls_session_receiveCallback(PVOID, unsigned char*, ULONG);
 VOID dtls_session_setTimerCallback(PVOID, UINT32, UINT32);
 INT32 dtls_session_getTimerCallback(PVOID);
-#if (MBEDTLS_VERSION_NUMBER == 0x03000000 || MBEDTLS_VERSION_NUMBER == 0x03020100)
+#if (MBEDTLS_VERSION_NUMBER >= 0x03000000)
 INT32 dtls_session_deriveKeyCallback(PVOID, mbedtls_ssl_key_export_type, const unsigned char*, size_t, const unsigned char[MAX_DTLS_RANDOM_BYTES_LEN],
                                      const unsigned char[MAX_DTLS_RANDOM_BYTES_LEN], mbedtls_tls_prf_types);
 #else
